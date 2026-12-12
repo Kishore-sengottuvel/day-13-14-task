@@ -1,0 +1,100 @@
+:root {
+    --primary-color: #5b4bdb;
+    --secondary-color: #171b3b;
+    --accent-color: #00c9a7;
+    --light-color: #f5f6ff;
+}
+
+body {
+    background: var(--light-color);
+    color: #222;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.custom-nav {
+    background: var(--secondary-color);
+}
+
+.hero {
+    background: linear-gradient(135deg, #1685e8, #101a45);
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 15px;
+}
+
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.data-section {
+    background: #e9eaff;
+    min-height: 550px;
+}
+
+.post-card {
+    border: none;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.post-card .card-title {
+    color: var(--primary-color);
+}
+
+.custom-footer {
+    background: var(--secondary-color);
+}
+
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode .feature-card,
+body.dark-mode .post-card,
+body.dark-mode .modal-content {
+    background: #29293a;
+    color: white;
+}
+
+body.dark-mode .data-section {
+    background: #1d1d2b;
+}
+
+body.dark-mode .post-card .card-title {
+    color: #a99cff;
+}
+
+body.dark-mode .form-control {
+    background: #292929;
+    color: white;
+    border-color: #555;
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #bbb;
+}
+
+body.dark-mode .form-label {
+    color: white;
+}
+
+@media(max-width: 576px) {
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
